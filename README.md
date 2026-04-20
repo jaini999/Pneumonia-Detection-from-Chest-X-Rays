@@ -40,37 +40,6 @@ This repository contains our Computer Vision course project on automated pediatr
 | ECE | 0.021 |
 | Brier Score | 0.032 |
 
-## Graphs and Visual Results
-### Confusion Matrix
-![Confusion Matrix](CV_project/cm.png)
-
-### ROC Curve
-![ROC Curve](CV_project/roc.png)
-
-### Precision-Recall Curve
-![Precision-Recall Curve](CV_project/precision.png)
-
-### Training Curves
-![Training vs Validation Loss](CV_project/trainingvsval.png)
-![Training Accuracy](CV_project/train_acc.png)
-![Training AUC](CV_project/train_auc.png)
-
-### Calibration / Reliability
-![Calibration Diagram](CV_project/cal.png)
-
-### Explainability (Grad-CAM)
-![Grad-CAM](CV_project/gradcam.png)
-
-### Error Taxonomy Visualization
-![Error Map](CV_project/errormap.png)
-
-## Repository Structure
-- `cv_final_3.ipynb`: Main experimentation notebook (sanitized outputs).
-- `CV_ResearchPprFinal.pdf`: Final research report.
-- `CV_project/main.tex`: LaTeX source of report.
-- `CV_project/references.bib`: Bibliography file.
-- `CV_project/*.png`: Graphs and analysis figures used in the report.
-
 ## Reproducibility
 The notebook includes code to:
 - install dependencies,
